@@ -5,6 +5,7 @@ import PlatosList from './component/PlatosList'
 import LoadingFallback from './component/LoadingFallback'
 
 const App = () => {
+  // Estado que guarda la peticion de los platos(fetchPlatos)
   const [platosPromise, setPlatosPromise] = useState(() => fetchPlatos())
 
   return (
